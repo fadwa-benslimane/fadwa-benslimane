@@ -38,7 +38,7 @@
 
 ### 📫 Connect With Me
 
-- LinkedIn: Add my LinkedIn profile here.
+- LinkedIn: https://www.linkedin.com/in/fadwa-benslimane-6684b3413 
 
 ---
 
